@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="squircle"><rect x="12" y="12" width="488" height="488" rx="110" ry="110"/></clipPath>
+    <radialGradient id="bgRadial" cx="50%" cy="40%" r="76%">
+      <stop offset="0%" stop-color="#5d3b89"/>
+      <stop offset="40%" stop-color="#352563"/>
+      <stop offset="78%" stop-color="#212255"/>
+      <stop offset="100%" stop-color="#131336"/>
+    </radialGradient>
+    <radialGradient id="goldHalo" cx="50%" cy="47%" r="54%">
+      <stop offset="0%" stop-color="#f7da7c" stop-opacity="0.34"/>
+      <stop offset="32%" stop-color="#d4af37" stop-opacity="0.16"/>
+      <stop offset="68%" stop-color="#60427d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#212255" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5cc"/>
+      <stop offset="28%" stop-color="#e8c35a"/>
+      <stop offset="62%" stop-color="#c99b26"/>
+      <stop offset="100%" stop-color="#916a11"/>
+    </linearGradient>
+    <linearGradient id="goldBright" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff9db"/>
+      <stop offset="35%" stop-color="#f0ce6d"/>
+      <stop offset="70%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a17716"/>
+    </linearGradient>
+    <linearGradient id="goldCover" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#edd072"/>
+      <stop offset="50%" stop-color="#cfa22b"/>
+      <stop offset="100%" stop-color="#8b6511"/>
+    </linearGradient>
+    <linearGradient id="medallionBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e2462"/>
+      <stop offset="55%" stop-color="#1e1d4b"/>
+      <stop offset="100%" stop-color="#131233"/>
+    </linearGradient>
+    <linearGradient id="pageLeft" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#f6f4fb"/>
+      <stop offset="78%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cfc8e2"/>
+    </linearGradient>
+    <linearGradient id="pageRight" x1="0%" y1="20%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cfc8e2"/>
+      <stop offset="22%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f1fa"/>
+    </linearGradient>
+    <linearGradient id="nibLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff9dc"/>
+      <stop offset="60%" stop-color="#e5c158"/>
+      <stop offset="100%" stop-color="#b88a1c"/>
+    </linearGradient>
+    <linearGradient id="nibRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5c158"/>
+      <stop offset="55%" stop-color="#c49521"/>
+      <stop offset="100%" stop-color="#855e0d"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#cfc8e2" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#171640"/>
+      <stop offset="50%" stop-color="#2e2669"/>
+      <stop offset="100%" stop-color="#171640"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="55%" stop-color="#f0ce6d"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <pattern id="sasiWave" width="160" height="96" patternUnits="userSpaceOnUse">
+      <path d="M0,16 Q20,2 40,16 T80,16 T120,16 T160,16 L160,36 Q140,22 120,36 T80,36 T40,36 T0,36 Z" fill="#4f357e" opacity="0.26"/>
+      <path d="M0,36 Q20,22 40,36 T80,36 T120,36 T160,36 L160,54 Q140,40 120,54 T80,54 T40,54 T0,54 Z" fill="#704e96" opacity="0.18"/>
+      <path d="M0,62 Q20,48 40,62 T80,62 T120,62 T160,62 L160,82 Q140,68 120,82 T80,82 T40,82 T0,82 Z" fill="#2c286c" opacity="0.34"/>
+      <path d="M0,16 Q20,2 40,16 T80,16 T120,16 T160,16" fill="none" stroke="#cfc8e2" stroke-width="1.2" stroke-dasharray="3,5" opacity="0.22"/>
+      <path d="M0,45 Q20,31 40,45 T80,45 T120,45 T160,45" fill="none" stroke="#e5c158" stroke-width="0.9" stroke-dasharray="2,7" opacity="0.22"/>
+      <path d="M0,74 Q20,60 40,74 T80,74 T120,74 T160,74" fill="none" stroke="#cfc8e2" stroke-width="1.1" stroke-dasharray="3,5" opacity="0.18"/>
+      <polygon points="40,18 45,25 40,32 35,25" fill="none" stroke="#e5c158" stroke-width="0.9" opacity="0.22"/>
+      <polygon points="120,18 125,25 120,32 115,25" fill="none" stroke="#cfc8e2" stroke-width="0.9" opacity="0.20"/>
+      <polygon points="80,64 85,71 80,78 75,71" fill="none" stroke="#e5c158" stroke-width="0.9" opacity="0.20"/>
+      <circle cx="0" cy="45" r="2" fill="#e5c158" opacity="0.18"/>
+      <circle cx="80" cy="45" r="2" fill="#e5c158" opacity="0.22"/>
+      <circle cx="160" cy="45" r="2" fill="#e5c158" opacity="0.18"/>
+    </pattern>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0b0921" flood-opacity="0.58"/>
+    </filter>
+    <filter id="elemShadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#0d0b26" flood-opacity="0.60"/>
+    </filter>
+    <filter id="nibShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#100e2e" flood-opacity="0.50"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect width="512" height="512" fill="url(#bgRadial)"/>
+    <rect width="512" height="512" fill="url(#sasiWave)"/>
+    <rect width="512" height="512" fill="url(#goldHalo)"/>
+    <g opacity="0.55" fill="none" stroke="#e5c158" stroke-width="1.3">
+      <polygon points="256,52 266,64 256,76 246,64"/>
+      <circle cx="256" cy="64" r="2.2" fill="#fff4c8" stroke="none"/>
+    </g>
+    <ellipse cx="256" cy="18" rx="360" ry="175" fill="url(#gloss)"/>
+    <g transform="translate(256 256) scale(1.0) translate(-256 -256)">
+      <g filter="url(#softShadow)">
+        <circle cx="256" cy="242" r="154" fill="url(#medallionBg)" stroke="url(#goldBright)" stroke-width="7.5"/>
+        <circle cx="256" cy="242" r="141" fill="none" stroke="#cfc8e2" stroke-width="1.5" stroke-dasharray="4,5" opacity="0.42"/>
+      </g>
+      <polygon points="256,79 263,88 256,97 249,88" fill="#fff4c8" stroke="#c99b26" stroke-width="1.2"/>
+      <circle cx="102" cy="242" r="4.2" fill="#e5c158"/>
+      <circle cx="410" cy="242" r="4.2" fill="#e5c158"/>
+      <g opacity="0.16" fill="#f0ce6d">
+        <polygon points="256,112 268,176 332,188 268,200 256,264 244,200 180,188 244,176"/>
+      </g>
+      <g filter="url(#elemShadow)">
+        <path d="M138,236 Q196,214 256,244 Q316,214 374,236 L380,318 Q316,294 256,326 Q196,294 132,318 Z"
+              fill="url(#goldCover)" stroke="#fff4c8" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M132,318 Q196,294 256,326 Q316,294 380,318 L377,328 Q316,304 256,336 Q196,304 135,328 Z"
+              fill="#7c570b"/>
+        <ellipse cx="256" cy="325" rx="14" ry="6" fill="url(#goldBright)"/>
+        <path d="M149,216 Q201,196 254,230 L254,306 Q201,274 146,296 Z"
+              fill="url(#pageLeft)" stroke="#d9d1ea" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M363,216 Q311,196 258,230 L258,306 Q311,274 366,296 Z"
+              fill="url(#pageRight)" stroke="#d9d1ea" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M256,229 L256,309" stroke="#998cb8" stroke-width="2.5" opacity="0.65"/>
+        <g stroke-linecap="round" fill="none">
+          <path d="M167,232 Q201,218 238,237" stroke="#c99b26" stroke-width="3.2" opacity="0.88"/>
+          <path d="M166,249 Q201,235 239,254" stroke="#8d82b0" stroke-width="2.6" opacity="0.58"/>
+          <path d="M165,264 Q201,250 240,269" stroke="#8d82b0" stroke-width="2.6" opacity="0.58"/>
+          <path d="M164,279 Q193,267 224,278" stroke="#8d82b0" stroke-width="2.6" opacity="0.50"/>
+        </g>
+        <g stroke-linecap="round" fill="none">
+          <path d="M274,237 Q311,218 345,232" stroke="#5b3a84" stroke-width="3.2" opacity="0.76"/>
+          <path d="M273,254 Q311,235 346,249" stroke="#8d82b0" stroke-width="2.6" opacity="0.58"/>
+          <path d="M279,274 C290,260 296,280 307,268 C316,258 327,267 340,261" stroke="#c99b26" stroke-width="3.6" opacity="0.96"/>
+        </g>
+        <path d="M248,308 L264,308 L264,344 L256,336 L248,344 Z" fill="#a82a45" stroke="#f0ce6d" stroke-width="1"/>
+      </g>
+      <g filter="url(#nibShadow)" transform="translate(256, 174) rotate(-26) translate(-256, -174)">
+        <rect x="241" y="102" width="30" height="16" rx="4" fill="#2b215c" stroke="url(#goldBright)" stroke-width="2.2"/>
+        <line x1="241" y1="110" x2="271" y2="110" stroke="#e5c158" stroke-width="1.4" opacity="0.8"/>
+        <path d="M256,222 L231,158 C236,143 241,128 242,118 L256,118 Z"
+              fill="url(#nibLeft)" stroke="#fff7d1" stroke-width="0.8" stroke-linejoin="round"/>
+        <path d="M256,222 L281,158 C276,143 271,128 270,118 L256,118 Z"
+              fill="url(#nibRight)" stroke="#9a6f10" stroke-width="0.8" stroke-linejoin="round"/>
+        <line x1="256" y1="168" x2="256" y2="219" stroke="#221e4f" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="256" cy="166" r="6.2" fill="#221e4f" stroke="#fff4c8" stroke-width="1.2"/>
+        <path d="M240,156 L252,202" stroke="#ffffff" stroke-width="1.6" opacity="0.55" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(278, 214)">
+        <path d="M0,-14 L3.2,-3.2 L14,0 L3.2,3.2 L0,14 L-3.2,3.2 L-14,0 L-3.2,-3.2 Z" fill="#fff9db"/>
+        <circle cx="0" cy="0" r="3" fill="#ffffff"/>
+      </g>
+      <g transform="translate(202, 160)" opacity="0.92">
+        <path d="M0,-8 L1.8,-1.8 L8,0 L1.8,1.8 L0,8 L-1.8,1.8 L-8,0 L-1.8,-1.8 Z" fill="#f5d576"/>
+      </g>
+      <g filter="url(#elemShadow)">
+        <rect x="150" y="362" width="212" height="54" rx="27" fill="url(#pillBg)" stroke="url(#goldBright)" stroke-width="3.6"/>
+        <rect x="157" y="368" width="198" height="42" rx="21" fill="none" stroke="#cfc8e2" stroke-width="1" stroke-dasharray="3,4" opacity="0.35"/>
+        <path d="M187.20,387.03 L187.97,387.03 Q189.04,387.03 189.51,386.36 L194.18,379.57 Q194.60,379.03 195.07,378.83 Q195.55,378.62 196.26,378.62 L200.45,378.62 L194.29,387.01 Q193.64,387.88 192.89,388.27 Q193.43,388.47 193.87,388.82 Q194.31,389.18 194.69,389.75 L200.96,399.38 L196.66,399.38 Q196.25,399.38 195.96,399.32 Q195.67,399.27 195.45,399.16 Q195.24,399.04 195.08,398.88 Q194.92,398.71 194.78,398.50 L190.08,391.27 Q189.82,390.88 189.43,390.71 Q189.04,390.55 188.37,390.55 L187.20,390.55 L187.20,399.38 L182.38,399.38 L182.38,378.62 L187.20,378.62 L187.20,387.03 Z M209.18,392.44 L209.18,399.38 L204.36,399.38 L204.36,378.62 L211.69,378.62 Q213.89,378.62 215.46,379.14 Q217.03,379.66 218.05,380.57 Q219.07,381.49 219.55,382.73 Q220.04,383.97 220.04,385.40 Q220.04,386.96 219.54,388.25 Q219.04,389.55 218.01,390.48 Q216.99,391.40 215.41,391.92 Q213.84,392.44 211.69,392.44 L209.18,392.44 Z M209.18,388.81 L211.69,388.81 Q213.57,388.81 214.40,387.91 Q215.23,387.01 215.23,385.40 Q215.23,384.69 215.01,384.11 Q214.80,383.52 214.36,383.10 Q213.93,382.68 213.26,382.46 Q212.60,382.22 211.69,382.22 L209.18,382.22 L209.18,388.81 Z M228.26,392.44 L228.26,399.38 L223.44,399.38 L223.44,378.62 L230.77,378.62 Q232.96,378.62 234.53,379.14 Q236.11,379.66 237.13,380.57 Q238.15,381.49 238.63,382.73 Q239.11,383.97 239.11,385.40 Q239.11,386.96 238.62,388.25 Q238.12,389.55 237.09,390.48 Q236.06,391.40 234.49,391.92 Q232.92,392.44 230.77,392.44 L228.26,392.44 Z M228.26,388.81 L230.77,388.81 Q232.64,388.81 233.47,387.91 Q234.30,387.01 234.30,385.40 Q234.30,384.69 234.09,384.11 Q233.87,383.52 233.44,383.10 Q233.00,382.68 232.34,382.46 Q231.68,382.22 230.77,382.22 L228.26,382.22 L228.26,388.81 Z M245.05,378.62 Q245.36,378.62 245.58,378.65 Q245.79,378.68 245.96,378.76 Q246.14,378.84 246.29,378.98 Q246.45,379.12 246.65,379.36 L256.51,391.83 Q256.45,391.23 256.42,390.67 Q256.40,390.11 256.40,389.61 L256.40,378.62 L260.64,378.62 L260.64,399.38 L258.13,399.38 Q257.58,399.38 257.20,399.20 Q256.82,399.03 256.45,398.59 L246.66,386.21 Q246.71,386.76 246.73,387.28 Q246.76,387.80 246.76,388.25 L246.76,399.38 L242.51,399.38 L242.51,378.62 L245.05,378.62 L245.05,378.62 Z M292.52,388.99 Q292.52,391.71 291.94,393.71 Q291.36,395.70 290.32,397.02 Q289.29,398.33 287.87,398.97 Q286.45,399.61 284.80,399.61 Q283.15,399.61 281.74,398.97 Q280.34,398.33 279.31,397.02 Q278.29,395.70 277.71,393.71 Q277.13,391.71 277.13,388.99 Q277.13,386.27 277.71,384.28 Q278.29,382.28 279.31,380.97 Q280.34,379.66 281.74,379.03 Q283.15,378.39 284.80,378.39 Q286.45,378.39 287.87,379.03 Q289.29,379.66 290.32,380.97 Q291.36,382.28 291.94,384.28 Q292.52,386.27 292.52,388.99 Z M287.96,388.99 Q287.96,386.84 287.69,385.47 Q287.42,384.09 286.97,383.31 Q286.53,382.52 285.96,382.23 Q285.39,381.94 284.80,381.94 Q284.21,381.94 283.65,382.23 Q283.09,382.52 282.66,383.31 Q282.22,384.09 281.96,385.47 Q281.69,386.84 281.69,388.99 Q281.69,391.16 281.96,392.53 Q282.22,393.90 282.66,394.69 Q283.09,395.48 283.65,395.77 Q284.21,396.06 284.80,396.06 Q285.39,396.06 285.96,395.77 Q286.53,395.48 286.97,394.69 Q287.42,393.90 287.69,392.53 Q287.96,391.16 287.96,388.99 Z M309.75,391.32 L311.88,391.32 L311.88,393.80 Q311.88,394.12 311.66,394.37 Q311.44,394.61 311.03,394.61 L309.75,394.61 L309.75,399.38 L305.90,399.38 L305.90,394.61 L297.55,394.61 Q297.13,394.61 296.80,394.35 Q296.47,394.10 296.38,393.71 L295.92,391.53 L305.53,378.62 L309.75,378.62 L309.75,391.32 Z M305.90,385.90 Q305.90,385.40 305.93,384.83 Q305.97,384.25 306.04,383.64 L300.55,391.32 L305.90,391.32 L305.90,385.90 Z M328.85,380.44 Q328.85,380.90 328.71,381.27 Q328.56,381.64 328.26,381.92 Q327.95,382.20 327.45,382.35 Q326.95,382.50 326.26,382.50 L321.30,382.50 L320.71,385.93 Q321.30,385.83 321.83,385.78 Q322.38,385.73 322.89,385.73 Q324.53,385.73 325.78,386.23 Q327.04,386.73 327.89,387.59 Q328.75,388.45 329.18,389.62 Q329.62,390.77 329.62,392.10 Q329.62,393.77 329.03,395.14 Q328.43,396.52 327.38,397.52 Q326.33,398.51 324.87,399.06 Q323.41,399.61 321.66,399.61 Q320.65,399.61 319.73,399.40 Q318.81,399.18 318.01,398.82 Q317.21,398.46 316.52,397.98 Q315.84,397.50 315.28,396.96 L316.65,395.13 Q316.86,394.85 317.15,394.70 Q317.43,394.55 317.76,394.55 Q318.19,394.55 318.57,394.79 Q318.94,395.02 319.39,395.30 Q319.84,395.58 320.44,395.81 Q321.04,396.03 321.92,396.03 Q322.80,396.03 323.43,395.74 Q324.06,395.45 324.45,394.95 Q324.84,394.44 325.02,393.76 Q325.20,393.09 325.20,392.32 Q325.20,390.81 324.35,390.01 Q323.49,389.22 321.92,389.22 Q320.52,389.22 319.18,389.75 L316.45,389.01 L318.22,378.62 L328.85,378.62 L328.85,380.44 Z" fill="url(#goldText)" fill-rule="evenodd"/>
+      </g>
+    </g>
+    
+        <rect x="20" y="20" width="472" height="472" rx="102" ry="102" fill="none" stroke="url(#goldRim)" stroke-width="6.5" opacity="0.96"/>
+        <rect x="33" y="33" width="446" height="446" rx="90" ry="90" fill="none" stroke="#e5c158" stroke-width="1.3" stroke-dasharray="6,6" opacity="0.40"/>
+        
+  </g>
+</svg>
