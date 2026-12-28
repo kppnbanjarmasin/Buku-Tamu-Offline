@@ -1,0 +1,45 @@
+{
+  "name": "Buku Tamu Offline — KPPN Tipe A1 Banjarmasin",
+  "short_name": "Buku Tamu 045",
+  "description": "Sistem pencatatan kunjungan tatap muka, antrean layanan CSO, bank Q&A, dan agenda rapat KPPN Tipe A1 Banjarmasin (KPPN045).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#212255",
+  "theme_color": "#212255",
+  "lang": "id",
+  "categories": ["government", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
