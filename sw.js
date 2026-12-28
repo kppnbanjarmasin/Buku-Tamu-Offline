@@ -1,14 +1,14 @@
-const CACHE_NAME = 'bt045-shell-v1';
+const CACHE_NAME = 'bt045-shell-v2';
 const SHELL_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './offline.html',
-  './icons/icon.svg',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/apple-touch-icon.png',
-  './icons/favicon-32.png'
+  './icon.svg',
+  './icon-192.png',
+  './icon-512.png',
+  './apple-touch-icon.png',
+  './favicon-32.png'
 ];
 
 self.addEventListener('install', function (event) {
